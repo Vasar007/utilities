@@ -268,3 +268,4 @@ __pycache__/
 [Bb]uild/
 .vscode/
 gtest-1.8.1/
+/.worktrees/
