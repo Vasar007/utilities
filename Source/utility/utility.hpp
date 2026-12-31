@@ -3,6 +3,7 @@
 #pragma once
 
 #include <cassert>
+#include <functional>
 #include <numeric>
 #include <memory>
 #include <sstream>

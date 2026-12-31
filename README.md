@@ -1,7 +1,7 @@
 # utilities
 
 [![License](https://img.shields.io/hexpm/l/plug.svg)](https://github.com/Vasar007/utilities/blob/master/LICENSE)
-[![Build Status](https://travis-ci.com/Vasar007/utilities.svg?branch=master)](https://travis-ci.com/Vasar007/utilities)
+[![C++ build](https://github.com/Vasar007/utilities/actions/workflows/cpp.yml/badge.svg?branch=master)](https://github.com/Vasar007/utilities/actions/workflows/cpp.yml)
 [![CodeFactor](https://www.codefactor.io/repository/github/vasar007/utilities/badge)](https://www.codefactor.io/repository/github/vasar007/utilities)
 
 Implementation of some useful functions that you cannot keep around.
