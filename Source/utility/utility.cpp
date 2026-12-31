@@ -2,6 +2,7 @@
 
 #include <cassert>
 #include <chrono>
+#include <cstdlib>
 #include <ctime>
 #include <random>
 
@@ -45,7 +46,7 @@ int random_int(const int exclusive_border)
 bool is_correct_number(const std::string_view str, const int flag)
 {
     char* ptr;
-    if (const double out = strtod(str.data(), &ptr); flag == 1)
+    if (const double out = std::strtod(str.data(), &ptr); flag == 1)
     {
         utils::println(std::cout, '\n', out);
     }

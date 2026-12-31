@@ -1,5 +1,6 @@
 // Copyright (C) 2019 Vasily Vasilyev (vasar007@yandex.ru)
 
+#include <cstdio>
 #include <limits>
 
 #include "print.hpp"
